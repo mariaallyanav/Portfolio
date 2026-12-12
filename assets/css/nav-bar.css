@@ -1,0 +1,62 @@
+.fw-small-caps {
+  font-variant: small-caps;
+  font-family: 'Roboto', sans-serif !important;
+}
+
+.text-purple {
+  color: #c084fc !important;
+  text-shadow: 0 0 12px rgba(168,85,247,0.5);
+}
+
+/* Navbar text */
+
+.portfolio-navbar .nav-link {
+  color: #e9e4f0 !important;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Navbar hover */
+
+.portfolio-navbar .nav-link:hover {
+  color: #c084fc !important;
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+}
+
+/* Job title */
+
+.hero-role {
+  color: #c084fc !important;
+  text-shadow: 0 0 12px rgba(168, 85, 247, 0.35);
+}
+
+.neon-title {
+  color: #d8b4fe !important;
+  text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #9333ea, 0 0 40px #7c3aed;
+}
+
+/* Default navbar links */
+
+.portfolio-navbar .nav-link {
+  color: #e9e4f0 !important;
+  transition: all 0.3s ease;
+}
+
+/* Neon glow when hovering */
+
+.portfolio-navbar .nav-link:hover {
+  color: #e9b8ff !important;
+  text-shadow: 0 0 5px #a855f7, 0 0 10px #a855f7, 0 0 20px #9333ea, 0 0 35px #7c3aed;
+}
+
+.neon-cv {
+  border: 1px solid #a855f7 !important;
+  color: #e9d5ff !important;
+  transition: all 0.3s ease;
+}
+
+.neon-cv:hover {
+  background: #7c3aed !important;
+  color: white !important;
+  box-shadow: 0 0 10px #a855f7, 0 0 20px #9333ea, 0 0 35px rgba(124, 58, 237, 0.7);
+}
+
